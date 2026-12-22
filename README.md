@@ -1,6 +1,6 @@
 # WritingStudio (WritingPET)
 
-**Try it:** https://katrien1213.github.io/WritingPET/
+**Try it:** https://ayy926.github.io/WritingPET/
 
 WritingStudio is a writing tool for novice writers, for the drafting stage. It supports non-linear writing: you can work on any paragraph in any order, the structure and the text develop together, and the guidance (scaffolding) fades as you become more confident.
 
@@ -26,7 +26,7 @@ It runs entirely in your browser. There is no account, no server and nothing to 
 
 ## Taking part in a user test
 
-1. Open https://katrien1213.github.io/WritingPET/ in a recent **Chrome, Edge, Safari or Firefox** on a laptop or desktop. A screen at least 1280 px wide works best.
+1. Open https://ayy926.github.io/WritingPET/ in a recent **Chrome, Edge, Safari or Firefox** on a laptop or desktop. A screen at least 1280 px wide works best.
 2. A demo project opens on first visit. Explore it, or start your own with **Start new project** in the left menu.
 3. Your work is saved automatically in this browser.
    - It stays there if you close the tab.
@@ -40,7 +40,7 @@ It runs entirely in your browser. There is no account, no server and nothing to 
 No build step and no dependencies: plain HTML, CSS and JavaScript.
 
 ```bash
-git clone https://github.com/katrien1213/WritingPET.git
+git clone https://github.com/ayy926/WritingPET.git
 cd WritingPET
 open index.html          # macOS; or double-click index.html
 ```
